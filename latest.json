@@ -1,0 +1,15 @@
+{
+  "app": "TEXTER MORGAN",
+  "version": "1.4.3",
+  "download_url": "https://github.com/maaanu-coder/texter-morgan-updates/releases/download/v1.4.3/Texter_Morgan_Setup.exe",
+  "sha256": "02d94dfc57d3c2d2eb8b4a88e1645c43bfae0a3abe1dfa75d77350adc7dfe1a3",
+  "size_bytes": 136027028,
+  "mandatory": false,
+  "release_notes": [
+    "TEXTER MORGAN app update",
+    "Subtitle timing and preview reliability fixes",
+    "SHA-256 verified automatic installation",
+    "User projects, model cache, FFmpeg and CUDA runtime are preserved"
+  ],
+  "published_at": "2026-12-23T07:52:31.6264040Z"
+}
